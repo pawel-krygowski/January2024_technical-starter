@@ -1,6 +1,6 @@
 # ASP.NET Core MVC — technical starter
 
-An archived learning snapshot of an ASP.NET Core MVC starter solution. This repository is kept as a reference to the original exercise structure, rather than presented as a completed portfolio project.
+A historical learning snapshot of an ASP.NET Core MVC starter solution, forked from [GrYzLy/January2024_technical-starter](https://github.com/GrYzLy/January2024_technical-starter). This repository is retained as a reference to the original exercise structure; it is not presented as an independently authored portfolio project.
 
 ## Technical structure
 
